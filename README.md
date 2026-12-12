@@ -10,6 +10,7 @@
 ![GPS](https://img.shields.io/badge/GPS-u--blox%20UBX%20NAV--PVT-0A5CA8)
 ![IMU](https://img.shields.io/badge/IMU-Bosch%20BMI160-EA0016)
 ![Output](https://img.shields.io/badge/output-10%20Hz%20ASCII-blue)
+![License](https://img.shields.io/badge/license-Apache%202.0-green)
 
 </div>
 
@@ -28,6 +29,7 @@
 9. [Configuration](#9-configuration)
 10. [Troubleshooting](#10-troubleshooting)
 11. [Project structure](#11-project-structure)
+12. [License](#12-license)
 
 ---
 
@@ -425,3 +427,11 @@ All settings are in `src/config.h`.
 ```
 
 **Related project:** [VDO_ESP32S3_Display](https://github.com/Reutertu3/VDO_ESP32S3_Display) is the display firmware that receives the data.
+
+---
+
+## 12 License
+
+Copyright 2026 M. Reuter.
+
+The source code of this project is licensed under the [Apache License, Version 2.0](LICENSE).
